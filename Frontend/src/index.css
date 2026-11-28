@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #152235;
+  background: #f5f7fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.font-display { font-family: 'Playfair Display', serif; }
+.mesh-bg {
+  background:
+    radial-gradient(circle at 10% 0%, rgba(201, 162, 77, .15), transparent 30%),
+    radial-gradient(circle at 100% 20%, rgba(42, 112, 105, .14), transparent 26%),
+    #071b33;
+}
+.glass { background: rgba(255,255,255,.72); backdrop-filter: blur(14px); }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+@keyframes shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.shimmer { overflow: hidden; position: relative; }
+.shimmer::after { content: ''; position: absolute; inset: 0; transform: translateX(-100%); animation: shimmer 1.8s infinite; background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent); }
